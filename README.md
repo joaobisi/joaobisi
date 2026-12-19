@@ -16,7 +16,7 @@ I enjoy learning new things, understanding how systems work, and improving the w
 - RAG, AI Agents & MCP
 - Go and .NET
 - System Design & Scalability
-- 
+
 <img align='right' alt="gif the office" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm5haWo4Z2MycmR1OG9tOHBjenFvNTljZG1xMzR0MGw4bWdpNWRtbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tkApIfibjeWt1ufWwj/giphy.webp" width="230"/>
 
 ### 🌎 Let's Connect
