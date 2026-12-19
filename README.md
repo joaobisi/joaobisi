@@ -8,7 +8,7 @@ Currently working on a financial management and risk management platform serving
 
 I enjoy learning new things, understanding how systems work, and improving the way software is built.
 
-### 🚀 Currently Exploring
+### 🔍 Currently Exploring
 
 - Software Architecture & Distributed Systems
 - Cloud Computing & DevOps
